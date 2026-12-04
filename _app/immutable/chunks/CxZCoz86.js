@@ -1,0 +1,1 @@
+import{I as e,Mt as t,Nt as n,Tt as r,U as i,V as a,c as o,ct as s,h as c,wt as l}from"./Bi1CLa7o.js";var u={card:`_card_8y997_1`},d=new Set([`$$slots`,`$$events`,`$$legacy`,`class`,`children`]),f=i(`<div><!></div>`);function p(i,p){r(p,!0);let m=o(p,d);var h=f();c(h,()=>({class:[u.card,p.class],...m}));var g=s(h);e(g,()=>p.children??n),t(h),a(i,h),l()}export{p as t};

@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";var t=((t={},n={})=>(n.locale??e())===`de`?`Etwas ist schiefgelaufen.`:`Something went wrong.`);export{t};

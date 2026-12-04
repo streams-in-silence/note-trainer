@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";var t=((t={},n={})=>(n.locale??e())===`de`?`Tasten`:`Keys`),n=((t={},n={})=>(n.locale??e())===`de`?`Einstellungen`:`Settings`);export{t as n,n as t};

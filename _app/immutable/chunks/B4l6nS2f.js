@@ -1,0 +1,1 @@
+import{R as e,S as t,Tt as n,U as r,V as i,rt as a,ut as o,wt as s,x as c}from"./Bi1CLa7o.js";var l={key:`_key_t4gcd_1`},u=r(`<kbd aria-hidden="true"> </kbd>`);function d(r,d){n(d,!0);var f=u(),p=o(f,!0);a(()=>{c(f,1,t([l.key,`hide-on-touch`])),e(p,d.key)}),i(r,f),s()}export{d as t};

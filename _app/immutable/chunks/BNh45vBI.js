@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";import"./CV3VEeeV.js";function t(t){return new Intl.NumberFormat(e(),{style:`percent`}).format(t)}export{t};

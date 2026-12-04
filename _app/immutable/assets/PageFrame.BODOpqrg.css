@@ -1,0 +1,1 @@
+:where(._frame_m0gwg_2){gap:var(--space-6);width:min(100%,72rem);padding:var(--space-6) var(--space-8);grid-template-columns:minmax(0,1fr);align-content:start;margin:0 auto;display:grid}@media (width<30rem){:where(._frame_m0gwg_2){padding-inline:var(--space-4)}}

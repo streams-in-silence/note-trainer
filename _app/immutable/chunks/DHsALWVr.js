@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";var t=((t,n={})=>(n.locale??e())===`de`?`Lektion ${t?.number} · ${t?.title}`:`Lesson ${t?.number} · ${t?.title}`);export{t};

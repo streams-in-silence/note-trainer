@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";var t=((t,n={})=>(n.locale??e())===`de`?`${t?.right} von ${t?.total} richtig`:`${t?.right} of ${t?.total} right`);export{t};

@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";import"./CV3VEeeV.js";function t(t){return new Intl.NumberFormat(e(),{style:`unit`,unit:`second`,minimumFractionDigits:1,maximumFractionDigits:1}).format(t/1e3)}export{t};

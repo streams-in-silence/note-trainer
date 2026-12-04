@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The browser bar; same colors as --color-surface. theme.ts follows a theme override. -->
+    <meta name="theme-color" content="#f6f1e4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1b1916" media="(prefers-color-scheme: dark)" />
+    <script>
+      // The theme setting before the first paint, so the page does not flash in the system
+      // theme (src/modules/core/profiles/adapter/in/ui/theme.ts writes the key). No entry or an unknown
+      // value: System.
+      try {
+        const theme = localStorage.getItem('note-trainer.theme');
+        if (theme === 'light' || theme === 'dark') {
+          document.documentElement.style.colorScheme = theme;
+        }
+      } catch {}
+    </script>
+    <link rel="manifest" href="/note-trainer/manifest.en.webmanifest" />
+    <script>
+      // The language before the first paint, in the order Paraglide picks it
+      // (src/modules/common/i18n/savedLocale.ts): the language setting, the browser language,
+      // English. It sets <html lang> and the manifest, so an install gets the app name in it.
+      // A block keeps the names out of the global scope.
+      {
+        const locales = ['de', 'en'];
+        let locale;
+        try {
+          const saved = localStorage.getItem('note-trainer.language');
+          if (locales.includes(saved)) locale = saved;
+        } catch {}
+        locale ??=
+          navigator.languages
+            .map((language) => language.split('-')[0].toLowerCase())
+            .find((language) => locales.includes(language)) ?? 'en';
+        document.documentElement.lang = locale;
+        const manifest = document.querySelector('link[rel="manifest"]');
+        manifest.href = manifest.href.replace('manifest.en.', `manifest.${locale}.`);
+      }
+    </script>
+    <link rel="icon" href="/note-trainer/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/note-trainer/apple-touch-icon-180x180.png" />
+    <link href="/note-trainer/_app/immutable/entry/start.BYlYnC-r.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DclECHGd.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DRSZPr2b.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/Bi1CLa7o.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/BZN_k1Nt.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/entry/app.BNk80s_T.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/nodes/0.Bt4QQvWn.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/XKyaHtl9.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DPUdcl3P.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/C2VqpVC_.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CV3VEeeV.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/C5y0vyML.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CIA2nvhm.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/-E41Xq8P.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/B95BUsOL.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/BU7ZXmIx.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/B-UxDVw7.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/BXjGai3g.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/B483ZW4Y.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CF5OGm93.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/g9QYbHpz.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DmtMv57_.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/B4l6nS2f.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/Chw6z1ZR.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DGjXGTg7.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/BCDg2ij-.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CxZCoz86.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CYTryc62.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/C297gAYR.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/BGNXI0M0.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/7wG7dMK8.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/w7YJAkCq.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/AHR8saTj.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/PEiR9IrQ.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/IFwMtoUn.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DRIAO3sx.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/BgcC5-5J.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CnB6Ef2I.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/B-fwBfdl.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/-hQ8thHZ.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/CkyWBAUt.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/DvY3eXoZ.js" rel="modulepreload">
+		<link href="/note-trainer/_app/immutable/chunks/AvoPtZBr.js" rel="modulepreload">
+		
+		<link href="/note-trainer/_app/immutable/assets/icon.-9JU50EK.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/Button.CPFZpI3X.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/context.VFaKgrnp.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/ProgressBar.BL9KWvr4.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/KeyHint.DxqF4LdG.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/NoteCap.yi36wx1x.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/Card.CPLnnfVG.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/noteColor.DhnKXdPU.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/LetterRow.uSqCkwDH.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/LetterSlot.ujJsJXye.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/ChoiceGroup.DSjHwKZ7.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/SettingsSection.DBdxEveL.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/Select.C5KG1rJ0.css" rel="stylesheet">
+		<link href="/note-trainer/_app/immutable/assets/0.B-u42NJh.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">
+			<script>
+				{
+					__sveltekit_e7c969 = {
+						base: "/note-trainer",
+						version: "1796425095615",
+						assets: "/note-trainer"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					import("/note-trainer/_app/immutable/entry/start.BYlYnC-r.js").then(async (kit) => {
+						kit.init(__sveltekit_e7c969);
+						const app = await import("/note-trainer/_app/immutable/entry/app.BNk80s_T.js");
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '/note-trainer/service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
+				}
+			</script>
+		</div>
+  </body>
+</html>

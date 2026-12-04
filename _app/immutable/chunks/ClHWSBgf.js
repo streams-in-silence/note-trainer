@@ -1,0 +1,1 @@
+import{a as e,i as t,n}from"./Bi1CLa7o.js";import"./Bizpw0tl.js";async function r(){await t.complete?.catch(()=>{}),e.state.session||await n(e.url.href,{state:{session:!0},shallow:!0})}export{r as t};

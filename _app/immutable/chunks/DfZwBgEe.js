@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";var t=((t={},n={})=>(n.locale??e())===`de`?`Zur Startseite`:`Go to home page`);export{t};

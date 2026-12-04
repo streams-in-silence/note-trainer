@@ -1,0 +1,1 @@
+var e=864e5;function t(t,n){return new Date(Date.parse(`${t}T00:00:00Z`)+n*e).toISOString().slice(0,10)}function n(t,n){return(Date.parse(`${n}T00:00:00Z`)-Date.parse(`${t}T00:00:00Z`))/e}export{n,t};

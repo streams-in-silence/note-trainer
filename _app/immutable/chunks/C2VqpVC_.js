@@ -1,0 +1,1 @@
+import{n as e}from"./Bi1CLa7o.js";var t=0,n=!1;function r(e){e.shallow||(e.type===`enter`?t=0:e.type===`popstate`?t=Math.max(0,t+(e.delta??-1)):n||t++)}async function i(t){n=!0;try{await e(t,{replace:!0})}finally{n=!1}}function a(n){t>0?history.back():e(n)}export{i as n,r,a as t};

@@ -1,0 +1,1 @@
+import{bt as e}from"./Bi1CLa7o.js";import{i as t}from"./DPUdcl3P.js";var n=((e={},n={})=>(n.locale??t(),`Bass`)),r=((e={},n={})=>(n.locale??t())===`de`?`Lesen + Schreiben`:`Read + write`),i=((e={},n={})=>(n.locale??t(),`+ ♭`)),a=((e={},n={})=>(n.locale??t(),`+ ♯`)),[o,s]=e();export{r as a,i,s as n,n as o,a as r,o as t};

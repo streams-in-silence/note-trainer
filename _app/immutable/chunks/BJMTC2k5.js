@@ -1,0 +1,1 @@
+import{i as e}from"./DPUdcl3P.js";import{n as t}from"./B-fwBfdl.js";var n=((t={},n={})=>(n.locale??e())===`de`?`übermorgen`:`the day after tomorrow`),r=((t,n={})=>(n.locale??e())===`de`?`in ${t?.days} Tagen`:`in ${t?.days} days`),i=((t={},n={})=>(n.locale??e())===`de`?`morgen`:`tomorrow`);function a(e,a){let o=t(a,e);return o<=1?i():o===2?n():r({days:o})}export{a as t};

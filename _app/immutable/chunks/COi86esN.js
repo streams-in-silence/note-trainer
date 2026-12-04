@@ -1,0 +1,1 @@
+import{I as e,Mt as t,S as n,Tt as r,U as i,V as a,ct as o,rt as s,wt as c,x as l}from"./Bi1CLa7o.js";var u={frame:`_frame_m0gwg_2`},d=i(`<main><!></main>`);function f(i,f){r(f,!0);var p=d(),m=o(p);e(m,()=>f.children),t(p),s(()=>l(p,1,n([u.frame,f.class]))),a(i,p),c()}export{f as t};

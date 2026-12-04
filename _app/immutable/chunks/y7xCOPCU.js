@@ -1,0 +1,1 @@
+import{a as e}from"./Bi1CLa7o.js";import"./Bizpw0tl.js";var t=class{leaving;leave(){e.state.session&&(this.leaving=new Promise(e=>{addEventListener(`popstate`,()=>e(),{once:!0})}),history.back())}async done(){await this.leaving,this.leaving=void 0}};export{t};
